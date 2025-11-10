@@ -1,0 +1,8 @@
+com\mycompany\urgenciashospitalarias\Clases\Atencion.class
+com\mycompany\urgenciashospitalarias\Clases\Evento.class
+com\mycompany\urgenciashospitalarias\Clases\Paciente.class
+com\mycompany\urgenciashospitalarias\Clases\Seguro.class
+com\mycompany\urgenciashospitalarias\Enumeraciones\EstadoAtencion.class
+com\mycompany\urgenciashospitalarias\Enumeraciones\Prioridad.class
+com\mycompany\urgenciashospitalarias\Clases\Insumo.class
+com\mycompany\urgenciashospitalarias\UrgenciasHospitalarias.class
